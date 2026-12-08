@@ -1,0 +1,83 @@
+
+[
+    {
+        "id": 1,
+        "name": "Basreng Pedas",
+        "category": "Camilan",
+        "price": 12000,
+        "description": "Basreng renyah dengan bumbu pedas khas Indonesia.",
+        "image": "./images/basreng.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Keripik Pisang",
+        "category": "Camilan",
+        "price": 12000,
+        "description": "Keripik pisang gurih dan renyah.",
+        "image": "./images/keripikpisang.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Keripik Singkong",
+        "category": "Camilan",
+        "price": 13000,
+        "description": "Keripik singkong renyah dan gurih.",
+        "image": "./images/singkong.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Kacang Goreng",
+        "category": "Camilan",
+        "price": 10000,
+        "description": "Kacang goreng pilihan dengan rasa gurih.",
+        "image": "./images/kacang_goreng.webp"
+    },
+    {
+        "id": 8,
+        "name": "Nasi Goreng",
+        "category": "Makanan",
+        "price": 16000,
+        "description": "Nasi goreng lezat dengan bumbu pilihan.",
+        "image": "./images/nasi_goreng.jpg"
+    },
+    {
+        "id": 9,
+        "name": "Nasi Kuning",
+        "category": "Makanan",
+        "price": 13000,
+        "description": "Nasi kuning gurih dengan cita rasa khas.",
+        "image": "./images/nasi_kuning.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Nasi Uduk",
+        "category": "Makanan",
+        "price": 14000,
+        "description": "Nasi uduk gurih dengan aroma santan.",
+        "image": "./images/nasi_uduk.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Es Kopi Teh",
+        "category": "Minuman",
+        "price": 12000,
+        "description": "Kopi susu segar dengan rasa nikmat.",
+        "image": "./images/es_kopiteh.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Es Teh Hijau",
+        "category": "Minuman",
+        "price": 15000,
+        "description": "Minuman teh hijau segar dan nikmat.",
+        "image": "./images/esteh_hijau.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Es Teh Lemon",
+        "category": "Minuman",
+        "price": 12000,
+        "description": "Teh dingin dengan perpaduan lemon segar.",
+        "image": "./images/esteh_lemon.jpg"
+    }
+]

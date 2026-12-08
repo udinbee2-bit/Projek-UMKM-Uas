@@ -1,0 +1,538 @@
+
+/* ======================================
+   1. PENGATURAN DASAR
+====================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8faf7;
+    color: #243b2c;
+    line-height: 1.6;
+}
+
+.label {
+    color: #b77b42;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+/* ======================================
+   2. HEADER DAN NAVIGASI
+====================================== */
+
+header {
+    background: #194d35;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1100px;
+    margin: auto;
+    padding: 18px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 span {
+    color: #e9bd78;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: #e9bd78;
+}
+
+#menuBtn {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+/* ======================================
+   3. BERANDA
+====================================== */
+
+.hero {
+    max-width: 1100px;
+    margin: auto;
+    padding: 85px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #b77b42;
+}
+
+.hero p {
+    color: #68776c;
+    margin-bottom: 20px;
+}
+
+.hero-image {
+    font-size: 120px;
+    background: #e5eddf;
+    padding: 40px;
+    border-radius: 30px;
+}
+
+
+/* ======================================
+   4. TOMBOL
+====================================== */
+
+.btn {
+    display: inline-block;
+    background: #194d35;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background: #276b49;
+}
+
+
+/* ======================================
+   5. BAGIAN PRODUK
+====================================== */
+
+.section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 20px;
+}
+
+.section h2,
+.about h2 {
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+.section > p {
+    color: #718075;
+}
+
+#search {
+    width: 100%;
+    padding: 13px;
+    margin: 25px 0 15px;
+    border: 1px solid #dce4da;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+
+/* ======================================
+   6. FILTER PRODUK
+====================================== */
+
+.filters {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.filter {
+    border: 1px solid #194d35;
+    background: white;
+    color: #194d35;
+    padding: 9px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.filter.active,
+.filter:hover {
+    background: #194d35;
+    color: white;
+}
+
+#status {
+    margin: 15px 0;
+    color: #68776c;
+    font-size: 14px;
+}
+
+
+/* ======================================
+   7. GRID PRODUK
+====================================== */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    overflow: hidden;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* ======================================
+   8. GAMBAR PRODUK
+====================================== */
+
+.product-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    background: #eaf0e6;
+}
+
+.product-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.08);
+}
+
+.image-error {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #a93229;
+    font-size: 14px;
+}
+
+
+/* ======================================
+   9. INFORMASI PRODUK
+====================================== */
+
+.product-info {
+    padding: 18px;
+}
+
+.product-info h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.product-info p {
+    color: #778278;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.category {
+    display: inline-block;
+    background: #eaf0e6;
+    color: #276b49;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.price {
+    color: #276b49 !important;
+    font-weight: bold;
+    font-size: 17px !important;
+}
+
+
+/* ======================================
+   10. TOMBOL PILIH PRODUK
+====================================== */
+
+.add-btn {
+    background: #194d35;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.add-btn:hover {
+    background: #276b49;
+}
+
+
+/* ======================================
+   11. TENTANG KAMI
+====================================== */
+
+.about {
+    background: #eaf0e6;
+    padding: 70px max(20px, calc((100% - 1060px) / 2));
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.about p {
+    color: #68776c;
+    margin: 12px 0;
+}
+
+.about-icon {
+    font-size: 120px;
+}
+
+
+/* ======================================
+   12. FORM PESANAN
+====================================== */
+
+form {
+    max-width: 650px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e5eae2;
+    margin-top: 25px;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #dce4da;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+#pesan {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #276b49;
+}
+
+
+/* ======================================
+   13. TABEL PESANAN
+====================================== */
+
+.table-wrap {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    min-width: 600px;
+}
+
+th,
+td {
+    padding: 13px;
+    border-bottom: 1px solid #e6eae4;
+    text-align: left;
+    font-size: 13px;
+}
+
+th {
+    background: #194d35;
+    color: white;
+}
+
+
+/* ======================================
+   14. TOMBOL HAPUS
+====================================== */
+
+.delete-btn {
+    background: #c94b42;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #a93229;
+}
+
+
+/* ======================================
+   15. FOOTER
+====================================== */
+
+footer {
+    background: #194d35;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 13px;
+    color: #d3e0d4;
+}
+
+
+/* ======================================
+   16. RESPONSIVE TABLET
+====================================== */
+
+@media (max-width: 800px) {
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+}
+
+
+/* ======================================
+   17. RESPONSIVE SMARTPHONE
+====================================== */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    #menuBtn {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        padding-top: 15px;
+        gap: 12px;
+    }
+
+    .menu.open {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 55px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-image {
+        font-size: 90px;
+        align-self: center;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .product-image {
+        height: 150px;
+    }
+
+    .product-info {
+        padding: 10px;
+    }
+
+    .product-info h3 {
+        font-size: 15px;
+    }
+
+    .product-info p {
+        font-size: 12px;
+    }
+
+    .about {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .about-icon {
+        align-self: center;
+    }
+
+    .section h2,
+    .about h2 {
+        font-size: 26px;
+    }
+
+}

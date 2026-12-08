@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafli UMKM Store</title>
+    <link rel="icon" type="image/svg+xml" href="images/raflistore-icon.svg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo" aria-label="RafliStore - Beranda" style="display:block; text-decoration:none;">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 140" style="height:46px; width:auto; display:block;" role="img" aria-label="RafliStore - Produk Lokal Berkualitas">
+        <defs>
+            <linearGradient id="navGold" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#E6A862"/>
+                <stop offset="1" stop-color="#B87333"/>
+            </linearGradient>
+        </defs>
+        <circle cx="65" cy="70" r="60" fill="#F4EFE6"/>
+        <circle cx="65" cy="70" r="52" fill="none" stroke="#B87333" stroke-width="1.8" opacity="0.85"/>
+        <g fill="none" stroke="#1A4D37" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M47 38 V102"/>
+            <path d="M47 38 H69 a20 20 0 0 1 0 40 H47"/>
+        </g>
+        <path d="M65 80 C82 76 96 90 96 108 C79 110 64 99 65 80 Z" fill="url(#navGold)"/>
+        <path d="M69 84 L92 105" stroke="#F4EFE6" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M86 40 C86 30 93 24 102 24 C102 33 96 40 86 40 Z" fill="url(#navGold)"/>
+        <text x="148" y="78" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.5" fill="#FFFFFF">Rafli<tspan fill="#E6A862">Store.</tspan></text>
+        <rect x="150" y="92" width="34" height="2.5" rx="1.2" fill="#E6A862"/>
+        <text x="150" y="115" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3.6" fill="#BFD3C8">PRODUK LOKAL BERKUALITAS</text>
+    </svg>
+</a>
+
+        <div class="menu" id="menu">
+            <a href="#home">Beranda</a>
+            <a href="#produk">Produk</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#pesanan">Pesanan</a>
+        </div>
+
+        <button id="menuBtn" type="button">☰</button>
+    </nav>
+</header>
+
+<main>
+
+    <!-- BERANDA -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="label">PRODUK UMKM LOKAL</p>
+
+            <h1>
+                Temukan Produk Lokal
+                <span>Berkualitas.</span>
+            </h1>
+
+            <p>
+                Jelajahi berbagai produk UMKM pilihan
+                dengan harga terjangkau dan kualitas terbaik.
+            </p>
+
+            <a href="#produk" class="btn">Lihat Produk →</a>
+        </div>
+
+      <div class="hero-image" style="display:flex; align-items:center; justify-content:center;">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="5 10 120 120" width="120" height="120" role="img" aria-label="Logo RafliStore">
+        <defs>
+            <linearGradient id="heroG" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#25694B"/>
+                <stop offset="1" stop-color="#0F3324"/>
+            </linearGradient>
+            <linearGradient id="heroGold" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#D9964F"/>
+                <stop offset="1" stop-color="#A8672A"/>
+            </linearGradient>
+        </defs>
+        <circle cx="65" cy="70" r="60" fill="url(#heroG)"/>
+        <circle cx="65" cy="70" r="52" fill="none" stroke="#D9964F" stroke-width="1.8" opacity="0.85"/>
+        <g fill="none" stroke="#F4EFE6" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M47 38 V102"/>
+            <path d="M47 38 H69 a20 20 0 0 1 0 40 H47"/>
+        </g>
+        <path d="M65 80 C82 76 96 90 96 108 C79 110 64 99 65 80 Z" fill="url(#heroGold)"/>
+        <path d="M69 84 L92 105" stroke="#0F3324" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M86 40 C86 30 93 24 102 24 C102 33 96 40 86 40 Z" fill="url(#heroGold)"/>
+    </svg>
+</div>
+    </section>
+
+    <!-- KATALOG PRODUK -->
+    <section class="section" id="produk">
+
+        <p class="label">KATALOG PRODUK</p>
+        <h2>Produk Unggulan Kami</h2>
+        <p>Temukan produk lokal favoritmu.</p>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Cari nama produk..."
+        >
+
+        <div class="filters">
+            <button class="filter active" data-category="Semua">
+                Semua
+            </button>
+
+            <button class="filter" data-category="Makanan">
+                Makanan
+            </button>
+
+            <button class="filter" data-category="Minuman">
+                Minuman
+            </button>
+
+            <button class="filter" data-category="Camilan">
+                Camilan
+            </button>
+        </div>
+
+        <div id="status">Memuat produk...</div>
+
+        <div class="product-grid" id="productList"></div>
+
+    </section>
+
+
+    <!-- TENTANG KAMI -->
+    <section class="about" id="tentang">
+
+        <div>
+            <p class="label">TENTANG KAMI</p>
+
+            <h2>Mendukung UMKM Indonesia</h2>
+
+            <p>
+                Rafli UMKM Store merupakan website katalog
+                produk lokal yang bertujuan memperkenalkan
+                produk usaha mikro, kecil, dan menengah
+                kepada masyarakat.
+            </p>
+
+            <p>
+                Kami ingin membantu produk lokal agar lebih
+                dikenal dan mudah ditemukan oleh pelanggan.
+            </p>
+        </div>
+
+        <div class="about-icon">🌱</div>
+
+    </section>
+
+
+    <!-- FORM PEMESANAN -->
+    <section class="section" id="form-pesanan">
+
+        <p class="label">FORM PEMESANAN</p>
+        <h2>Pesan Produk</h2>
+
+        <p>Silakan isi formulir pemesanan berikut.</p>
+
+        <form id="orderForm">
+
+            <label for="nama">Nama Lengkap</label>
+            <input
+                type="text"
+                id="nama"
+                placeholder="Masukkan nama"
+                required
+            >
+
+            <label for="email">Email</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="nama@email.com"
+                required
+            >
+
+            <label for="telepon">Nomor Telepon</label>
+            <input
+                type="tel"
+                id="telepon"
+                placeholder="08xxxxxxxxxx"
+                required
+            >
+
+            <label for="pilihProduk">Pilih Produk</label>
+            <select id="pilihProduk" required>
+                <option value="">Pilih produk</option>
+            </select>
+
+            <label for="jumlah">Jumlah Pesanan</label>
+            <input
+                type="number"
+                id="jumlah"
+                min="1"
+                value="1"
+                required
+            >
+
+            <label for="catatan">Catatan</label>
+            <textarea
+                id="catatan"
+                placeholder="Catatan tambahan"
+            ></textarea>
+
+            <p id="pesan"></p>
+
+            <button type="submit" class="btn">
+                Kirim Pesanan
+            </button>
+
+        </form>
+    </section>
+
+
+    <!-- DATA PESANAN -->
+    <section class="section" id="pesanan">
+
+        <p class="label">DATA PESANAN</p>
+        <h2>Daftar Pesanan</h2>
+
+        <p id="jumlahPesanan">0 pesanan</p>
+
+        <div class="table-wrap">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nama</th>
+                        <th>Produk</th>
+                        <th>Jumlah</th>
+                        <th>Telepon</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+
+                <tbody id="daftarPesanan">
+                    <tr>
+                        <td colspan="5">Belum ada pesanan.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+    <h3>Rafli UMKM Store</h3>
+
+    <p>© 2026 Muhamad Rafliudin | 241091700486</p>
+
+    <p>Proyek UAS Pemrograman Web 1</p>
+</footer>
+
+</body>
+</html>
